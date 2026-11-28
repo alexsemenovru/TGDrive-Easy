@@ -10,9 +10,9 @@
 
 | Платформа | Файл | Статус |
 |---|---|---|
-| Windows | `TGDrive-Easy.exe` | стабильная **v1.4.0** |
+| Windows | `TGDrive-Easy.exe` | стабильная **v1.4.1** |
 | Linux | `TGDrive-Easy-x86_64.AppImage` | стабильная — проверена на Kubuntu, Xubuntu и Ubuntu Classic |
-| macOS | `TGDrive-Easy-macos-unverified.zip` (внутри `.app`) | **непроверенная** — сборку не на чем было запустить |
+| macOS | `TGDrive-Easy-macos-unverified.zip` (внутри `.app`) | **непроверенная** — универсальная сборка (Intel и Apple Silicon, macOS 11+), но запустить её было негде |
 
 Windows и Linux — полноценный релиз. macOS помечена как непроверенная только потому, что у нас нет Mac для проверки: код и сборка готовы, но первый запуск на реальной системе может выявить шероховатости. Если что-то пойдёт не так — присылайте `app.log` и `tray.log`.
 

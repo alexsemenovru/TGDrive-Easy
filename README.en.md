@@ -10,9 +10,9 @@ All files are in [Releases](https://github.com/alexsemenovru/TGDrive-Easy/releas
 
 | Platform | File | Status |
 |---|---|---|
-| Windows | `TGDrive-Easy.exe` | stable **v1.4.0** |
+| Windows | `TGDrive-Easy.exe` | stable **v1.4.1** |
 | Linux | `TGDrive-Easy-x86_64.AppImage` | stable — tested on Kubuntu, Xubuntu and Ubuntu Classic |
-| macOS | `TGDrive-Easy-macos-unverified.zip` (contains `.app`) | **unverified** — there was no Mac to run it on |
+| macOS | `TGDrive-Easy-macos-unverified.zip` (contains `.app`) | **unverified** — universal build (Intel and Apple Silicon, macOS 11+), but there was no Mac to run it on |
 
 Windows and Linux are full releases. macOS is marked unverified only because we have no Mac to test it on: the code and builds are ready, but the first run on real hardware may reveal rough edges. If something goes wrong, please send `app.log` and `tray.log`.
 

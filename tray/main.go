@@ -25,7 +25,7 @@ var assets embed.FS
 
 const (
 	appName      = "TGDrive-Easy"
-	buildVersion = "1.4.0"
+	buildVersion = "1.4.1"
 	port         = 4100
 	driveLetter  = "Z:"
 

@@ -4,6 +4,8 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 DIST="$ROOT/dist"
+APP_VERSION=$(sed -n 's/.*buildVersion = "\([^"]*\)".*/\1/p' "$ROOT/main.go" | head -1)
+APP_VERSION=${APP_VERSION:-1.0.0}
 APP="$DIST/TGDrive-Easy.app"
 ICONSET="$DIST/icon.iconset"
 
@@ -19,7 +21,7 @@ for s in 16 32 64 128 256 512; do
 done
 iconutil -c icns "$ICONSET" -o "$APP/Contents/Resources/icon.icns"
 
-cat > "$APP/Contents/Info.plist" <<'PLIST'
+cat > "$APP/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -27,8 +29,8 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
   <key>CFBundleName</key><string>TGDrive-Easy</string>
   <key>CFBundleDisplayName</key><string>TGDrive-Easy</string>
   <key>CFBundleIdentifier</key><string>com.tgdrive.easy</string>
-  <key>CFBundleVersion</key><string>1.2.0</string>
-  <key>CFBundleShortVersionString</key><string>1.2.0</string>
+  <key>CFBundleVersion</key><string>${APP_VERSION}</string>
+  <key>CFBundleShortVersionString</key><string>${APP_VERSION}</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleExecutable</key><string>tgdrive-easy</string>
   <key>CFBundleIconFile</key><string>icon.icns</string>
